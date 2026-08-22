@@ -63,12 +63,6 @@ Add exported Power BI screenshots to `dashboard/screenshots/` and embed the stro
 
 ## Project Structure
 
-```
-and replace it with:
-
-```text
-## Project Structure
-
 ```text
 part-d-cost-variance-analysis/
 │
@@ -82,14 +76,3 @@ part-d-cost-variance-analysis/
 ├── cost_distribution_by_drug_class.png
 └── yoy_cost_growth.png
 
-## How to Reproduce
-1. Load `data/part_d_claims.csv` into your SQL environment as `part_d_claims`.
-2. Run the queries in `sql/part_d_analysis.sql`.
-3. Open `python/part_d_eda.ipynb` for the Python EDA workflow.
-4. Open `dashboard/part_d_dashboard.pbix` in Power BI Desktop.
-
-## Scope Note
-The dataset contains prescriber-level fields, but this portfolio version focuses on **drug-class and cost analysis**. Provider-level anomaly analysis is intentionally outside the current scope.
-
-## About
-Built as a portfolio project to demonstrate healthcare/PBM domain knowledge combined with SQL, Python, and Power BI analytics.
