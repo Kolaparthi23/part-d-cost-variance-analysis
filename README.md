@@ -61,31 +61,26 @@ The goal is to demonstrate how a data analyst can move from a healthcare busines
 ## Dashboard Preview
 Add exported Power BI screenshots to `dashboard/screenshots/` and embed the strongest one here before publishing the repository.
 
-## Repository Structure
+## Project Structure
+
+```
+and replace it with:
+
 ```text
-Medicare-Part-D-Cost-Variance-Analysis/
+## Project Structure
+
+```text
+part-d-cost-variance-analysis/
 │
 ├── README.md
 ├── summary.md
-│
-├── data/
-│   └── part_d_claims.csv
-│
-├── sql/
-│   └── part_d_analysis.sql
-│
-├── python/
-│   └── part_d_eda.ipynb
-│
-├── dashboard/
-│   ├── part_d_dashboard.pbix
-│   └── screenshots/
-│
-└── figures/
-    ├── average_cost_by_drug_class.png
-    ├── cost_distribution_by_drug_class.png
-    └── yoy_cost_growth.png
-```
+├── part_d_claims.csv
+├── part_d_analysis.sql
+├── part_d_eda.ipynb
+├── part_d_dashboard.pbix
+├── average_cost_by_drug_class.png
+├── cost_distribution_by_drug_class.png
+└── yoy_cost_growth.png
 
 ## How to Reproduce
 1. Load `data/part_d_claims.csv` into your SQL environment as `part_d_claims`.
