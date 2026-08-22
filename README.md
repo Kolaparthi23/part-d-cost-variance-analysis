@@ -59,7 +59,6 @@ The goal is to demonstrate how a data analyst can move from a healthcare busines
 > These are analytical recommendations, not claims that any particular drug or provider is inappropriate. Actual payer action would require additional clinical, formulary, pricing, and provider-level context.
 
 ## Dashboard Preview
-Add exported Power BI screenshots to `dashboard/screenshots/` and embed the strongest one here before publishing the repository.
 
 ## Project Structure
 
